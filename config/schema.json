@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://proton.example/schema/intermediate/1.0/schema.json",
+  "title": "Proton Intermediate Schema v1",
+  "type": "object",
+  "required": ["schema_version", "sample_id", "source", "task", "content", "quality", "generation"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "sample_id": {"type": "string", "minLength": 1},
+    "source": {
+      "type": "object", "required": ["dataset"],
+      "properties": {
+        "dataset": {"type": "string", "minLength": 1}, "source_id": {"type": ["string", "null"]},
+        "source_document_id": {"type": ["string", "null"]}, "source_url": {"type": ["string", "null"]},
+        "licence": {"type": ["string", "null"]}, "licence_source_url": {"type": ["string", "null"]},
+        "source_version": {"type": ["string", "null"]}, "raw_record_ref": {"type": ["string", "null"]}
+      }, "additionalProperties": true
+    },
+    "task": {"type": "object", "required": ["task_type"], "properties": {"task_type": {"type": "string"}, "instruction": {"type": ["string", "null"]}}, "additionalProperties": true},
+    "content": {"type": "object", "required": ["input", "output"], "properties": {"input": {"type": "string"}, "output": {"type": "string"}}, "additionalProperties": true},
+    "evidence": {"type": "object", "properties": {"supporting_evidence": {"type": "array"}, "contradicting_evidence": {"type": "array"}, "evidence_metadata": {"type": "object"}}, "additionalProperties": true},
+    "annotations": {"type": "object"},
+    "quality": {"type": "object", "required": ["validation_status", "review_status", "quality_flags"], "properties": {"validation_status": {"enum": ["passed", "failed", "pending_review"]}, "review_status": {"enum": ["pending", "approved", "rejected"]}, "quality_flags": {"type": "array", "items": {"type": "string"}}}, "additionalProperties": true},
+    "generation": {"type": "object", "required": ["is_synthetic"], "properties": {"is_synthetic": {"type": "boolean"}, "generator_model": {"type": ["string", "null"]}, "generation_version": {"type": ["string", "null"]}}, "additionalProperties": true}
+  }, "additionalProperties": true
+}

@@ -1,0 +1,6 @@
+version: "1.0"
+required: [sample_id, schema_version, source, task, content, quality, generation]
+nonempty_content: [input, output]
+review_statuses: [pending, approved, rejected]
+validation_statuses: [passed, failed, pending_review]
+max_chars: 1000000

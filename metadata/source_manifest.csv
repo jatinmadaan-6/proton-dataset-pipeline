@@ -1,0 +1,6 @@
+dataset,source_url,download_url,source_version,licence,licence_source_url,review_status
+PubMedQA,https://github.com/pubmedqa/pubmedqa,https://raw.githubusercontent.com/pubmedqa/pubmedqa/master/data/ori_pqal.json,pending_review,pending_review,https://github.com/pubmedqa/pubmedqa,acquired_licence_pending
+QASPER,https://huggingface.co/datasets/allenai/qasper,https://qasper-dataset.s3.us-west-2.amazonaws.com/qasper-test-and-evaluator-v0.3.tgz,0.3.0,pending_review,https://huggingface.co/datasets/allenai/qasper,acquired_licence_pending
+SciFact,https://github.com/allenai/scifact,https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz,pending_review,pending_review,https://github.com/allenai/scifact,acquired_licence_pending
+BioASQ,https://bioasq.org/,,user-provided,pending_review,https://bioasq.org/,pending_review
+PeerRead,https://github.com/allenai/PeerRead,,not-acquired,pending_review,https://github.com/allenai/PeerRead,pending_review

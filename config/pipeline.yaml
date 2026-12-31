@@ -1,0 +1,25 @@
+version: "1.0"
+seed: 42
+datasets: [pubmedqa, qasper, scifact, bioasq]
+optional_datasets: []
+paths:
+  raw: data/raw
+  extracted: data/extracted
+  canonical: data/canonical
+  quarantined: data/quarantined
+  reviewed: data/reviewed
+  splits: data/splits
+  conversational: data/conversational
+  metadata: metadata
+  reports: reports
+split:
+  train: 0.8
+  validation: 0.1
+  test: 0.1
+near_duplicate_threshold: 0.92
+generation:
+  enabled: false
+  provider: null
+  model: null
+  temperature: 0.0
+  prompt_version: "1"

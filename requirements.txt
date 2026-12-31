@@ -1,0 +1,5 @@
+PyYAML==6.0.3
+jsonschema==4.26.0
+requests==2.32.5
+pytest==9.0.2
+# Optional Hugging Face/Parquet support: huggingface_hub==1.28.0 and pyarrow==23.0.1

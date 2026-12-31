@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "datasets": {
+    "PubMedQA": {
+      "source_version": null,
+      "status": "acquired",
+      "sha256": "8b3276be8942ebbd77f3ddcda12c1749bf0e490045a736fd8438ee40cf37a41d"
+    },
+    "QASPER": {
+      "source_version": "0.3.0",
+      "status": "acquired",
+      "sha256": "72a52a41193e2838b8074f80ac074b94f956b84886c36a61c58a7df4171bdd72"
+    },
+    "SciFact": {
+      "source_version": null,
+      "status": "acquired",
+      "sha256": "11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be"
+    },
+    "BioASQ": {
+      "source_version": null,
+      "status": "user_import_required"
+    },
+    "PeerRead": {
+      "source_version": null,
+      "status": "licensing_investigation_only"
+    }
+  }
+}

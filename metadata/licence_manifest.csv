@@ -1,0 +1,6 @@
+dataset,licence,licence_source_url,underlying_material_status,permitted_use_assessment,review_status,unresolved_issues
+PubMedQA,pending_review,https://github.com/pubmedqa/pubmedqa,not assessed,not determined,pending_review,Confirm dataset and underlying article terms
+QASPER,pending_review,https://huggingface.co/datasets/allenai/qasper,not assessed,not determined,pending_review,Review each paper's source and reuse terms
+SciFact,pending_review,https://github.com/allenai/scifact,not assessed,not determined,pending_review,Repository license may not cover source papers
+BioASQ,pending_review,https://bioasq.org/,not assessed,not determined,pending_review,Follow official access and task terms
+PeerRead,pending_review,https://github.com/allenai/PeerRead,not assessed,not determined,pending_review,Repository documents licensing constraints; dataset card marks license unknown

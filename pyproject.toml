@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "proton-dataset-pipeline"
+version = "0.1.0"
+description = "Deterministic, provenance-preserving research dataset engineering pipeline"
+requires-python = ">=3.10,<3.15"
+dependencies = ["PyYAML==6.0.3", "jsonschema==4.26.0", "requests==2.32.5"]
+
+[project.optional-dependencies]
+test = ["pytest==9.0.2"]
+hf = ["huggingface_hub==1.28.0", "pyarrow==23.0.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+

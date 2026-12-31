@@ -1,0 +1,35 @@
+datasets:
+  pubmedqa:
+    source_url: https://github.com/pubmedqa/pubmedqa
+    licence: pending_review
+    licence_source_url: https://github.com/pubmedqa/pubmedqa
+    default_subsets: [pqa_labeled]
+    optional_subsets: [pqa_artificial, pqa_unlabeled]
+    files:
+      pqa_labeled: https://raw.githubusercontent.com/pubmedqa/pubmedqa/master/data/ori_pqal.json
+      pqa_artificial: https://raw.githubusercontent.com/pubmedqa/pubmedqa/master/data/ori_pqaa.json
+      pqa_unlabeled: https://raw.githubusercontent.com/pubmedqa/pubmedqa/master/data/ori_pqau.json
+  qasper:
+    source_url: https://huggingface.co/datasets/allenai/qasper
+    licence: pending_review
+    licence_source_url: https://huggingface.co/datasets/allenai/qasper
+    repo_id: allenai/qasper
+    revision: main
+    data_archives:
+      - https://qasper-dataset.s3.us-west-2.amazonaws.com/qasper-train-dev-v0.3.tgz
+      - https://qasper-dataset.s3.us-west-2.amazonaws.com/qasper-test-and-evaluator-v0.3.tgz
+  scifact:
+    source_url: https://github.com/allenai/scifact
+    licence: pending_review
+    licence_source_url: https://github.com/allenai/scifact
+    archive_url: https://github.com/allenai/scifact/archive/refs/heads/master.zip
+    data_archive_url: https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz
+  bioasq:
+    source_url: https://bioasq.org/
+    licence: pending_review
+    licence_source_url: https://bioasq.org/
+  peerread:
+    source_url: https://github.com/allenai/PeerRead
+    licence: pending_review
+    licence_source_url: https://github.com/allenai/PeerRead
+    acquisition_enabled: false

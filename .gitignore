@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+data/raw/**
+data/extracted/**
+data/canonical/**
+data/quarantined/**
+data/reviewed/**
+data/splits/**
+data/conversational/**
+metadata/provenance.jsonl
+reports/**
+!reports/**/.gitkeep
+*.log
